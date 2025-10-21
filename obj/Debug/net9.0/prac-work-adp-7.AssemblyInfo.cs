@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("prac-work-adp-7")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+04daad2ed079ff777605b1eb17bd46f1ee64d4fb")]
 [assembly: System.Reflection.AssemblyProductAttribute("prac-work-adp-7")]
 [assembly: System.Reflection.AssemblyTitleAttribute("prac-work-adp-7")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
