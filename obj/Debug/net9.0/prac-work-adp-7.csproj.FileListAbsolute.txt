@@ -1,0 +1,14 @@
+/mnt/devv/progs/dotnet/prac-work-adp-7/bin/Debug/net9.0/prac-work-adp-7
+/mnt/devv/progs/dotnet/prac-work-adp-7/bin/Debug/net9.0/prac-work-adp-7.deps.json
+/mnt/devv/progs/dotnet/prac-work-adp-7/bin/Debug/net9.0/prac-work-adp-7.runtimeconfig.json
+/mnt/devv/progs/dotnet/prac-work-adp-7/bin/Debug/net9.0/prac-work-adp-7.dll
+/mnt/devv/progs/dotnet/prac-work-adp-7/bin/Debug/net9.0/prac-work-adp-7.pdb
+/mnt/devv/progs/dotnet/prac-work-adp-7/obj/Debug/net9.0/prac-work-adp-7.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/devv/progs/dotnet/prac-work-adp-7/obj/Debug/net9.0/prac-work-adp-7.AssemblyInfoInputs.cache
+/mnt/devv/progs/dotnet/prac-work-adp-7/obj/Debug/net9.0/prac-work-adp-7.AssemblyInfo.cs
+/mnt/devv/progs/dotnet/prac-work-adp-7/obj/Debug/net9.0/prac-work-adp-7.csproj.CoreCompileInputs.cache
+/mnt/devv/progs/dotnet/prac-work-adp-7/obj/Debug/net9.0/prac-work-adp-7.dll
+/mnt/devv/progs/dotnet/prac-work-adp-7/obj/Debug/net9.0/refint/prac-work-adp-7.dll
+/mnt/devv/progs/dotnet/prac-work-adp-7/obj/Debug/net9.0/prac-work-adp-7.pdb
+/mnt/devv/progs/dotnet/prac-work-adp-7/obj/Debug/net9.0/prac-work-adp-7.genruntimeconfig.cache
+/mnt/devv/progs/dotnet/prac-work-adp-7/obj/Debug/net9.0/ref/prac-work-adp-7.dll

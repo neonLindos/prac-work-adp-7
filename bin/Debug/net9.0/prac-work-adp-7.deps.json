@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "prac-work-adp-7/1.0.0": {
+        "runtime": {
+          "prac-work-adp-7.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "prac-work-adp-7/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
